@@ -98,38 +98,51 @@ The objective is to extract meaningful business insights related to sales, profi
 
 ## 📁 Project Structure
 
+## 📁 Project Structure
+
 ```
-Ecommerce-Sales-Analysis/
+Superstore-Ecommerce-Sales-Analysis/
 │── README.md
-│── EcommerceSales.pbix
-│── Ecommerce_Sales_Analysis.sql
-│── SQL_Analysis_Report.pdf
 │
 ├── Dataset/
-│     └── Superstore.csv
+│   └── Superstore.csv
 │
-└── Images/
-      └── Dashboard.png
+├── SQL/
+│   ├── Ecommerce_Sales_Analysis.sql
+│   └── SQL_Analysis_Report.pdf
+│
+├── Power BI/
+│   └── Superstore_Sales_Dashboard.pbix
+│
+└── Screenshots/
+    ├── Dashboard.png
+    ├── KPI.png
+    ├── ProfitByCategory.png
+    ├── SalesByMonths.png
+    ├── SalesByProduct.png
+    ├── SalesByRegion.png
+    ├── SalesBySegment.png
+    └── SalesByState.png
 ```
 
 ---
 
 ## 🚀 How to Run
 
-1. Download the repository.
-2. Import `Superstore.csv` into MySQL.
-3. Execute the queries in `Ecommerce_Sales_Analysis.sql`.
-4. Open `EcommerceSales.pbix` using Power BI Desktop.
-5. Explore the interactive dashboard.
+1. Clone or download this repository.
+2. Import `Dataset/Superstore.csv` into MySQL.
+3. Execute the queries in `SQL/Ecommerce_Sales_Analysis.sql`.
+4. Open `Power BI/Superstore_Sales_Dashboard.pbix` using Power BI Desktop.
+5. Explore the interactive dashboard and compare it with the SQL analysis.
 
 ---
 
 ## 📜 Project Files
 
-- 📄 SQL Queries (`Ecommerce_Sales_Analysis.sql`)
-- 📘 SQL Analysis Report (`SQL_Analysis_Report.pdf`)
-- 📊 Power BI Dashboard (`EcommerceSales.pbix`)
-- 📂 Dataset (`Superstore.csv`)
+- 📄 SQL Queries – `SQL/Ecommerce_Sales_Analysis.sql`
+- 📘 SQL Analysis Report – `SQL/SQL_Analysis_Report.pdf`
+- 📊 Power BI Dashboard – `Power BI/Superstore_Sales_Dashboard.pbix`
+- 📂 Dataset – `Dataset/Superstore.csv`
 
 ---
 
