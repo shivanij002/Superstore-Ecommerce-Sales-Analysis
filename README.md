@@ -135,6 +135,6 @@ Ecommerce-Sales-Analysis/
 
 ## 👩‍💻 Author
 
-**Shivani Joshi**
+**Shivani J**
 
-Computer Science Engineer | Python | SQL | Power BI | Data Analytics
+Python | SQL | Power BI | Data Analytics
