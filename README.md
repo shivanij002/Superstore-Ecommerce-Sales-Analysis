@@ -39,8 +39,8 @@ The objective is to extract meaningful business insights related to sales, profi
 ---
 
 ## 📈 Dashboard Preview
-
-![Dashboard](Images/Dashboard.png)
+    
+![Dashboard](Screenshots/Dashboard.png)
 
 ---
 
